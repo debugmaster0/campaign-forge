@@ -44,3 +44,7 @@ Campaigns are saved on this computer, in the app's data folder. Nothing is sent 
 - Only the first 24,000 characters of uploaded text are sent to the model.
 - Scanned PDFs have no text; upload the pages as images.
 - Encounters are suggestions, not balanced 5e stat blocks.
+
+## License
+
+[MIT](LICENSE)
